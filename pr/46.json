@@ -1,0 +1,58 @@
+{
+  "lastUpdate": 1796633457393,
+  "repoUrl": "https://github.com/celabshq/benchmark-upload-and-plot-action",
+  "entries": {
+    "Test second action": [
+      {
+        "commit": {
+          "author": {
+            "name": "celabshq",
+            "username": "celabshq"
+          },
+          "committer": {
+            "name": "celabshq",
+            "username": "celabshq"
+          },
+          "id": "cdc2a16f4cdf0a926f376641fc452e4389a7d28c",
+          "message": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "timestamp": "2026-09-29T14:02:36Z",
+          "url": "https://github.com/celabshq/benchmark-upload-and-plot-action/pull/46/commits/cdc2a16f4cdf0a926f376641fc452e4389a7d28c"
+        },
+        "date": 1796633456754,
+        "bigger_is_better": false,
+        "benches": [
+          {
+            "value": 135,
+            "range": "± 24",
+            "unit": "ns/iter",
+            "os": "ubuntu-latest",
+            "name": "bench_fib_10"
+          },
+          {
+            "value": 18149,
+            "range": "± 755",
+            "unit": "ns/iter",
+            "os": "ubuntu-latest",
+            "name": "bench_fib_20"
+          }
+        ]
+      }
+    ]
+  },
+  "groupBy": {
+    "Test second action": [
+      "os",
+      "keySize"
+    ]
+  },
+  "schema": {
+    "Test second action": [
+      "os",
+      "keySize",
+      "name",
+      "platform",
+      "api",
+      "category"
+    ]
+  }
+}
